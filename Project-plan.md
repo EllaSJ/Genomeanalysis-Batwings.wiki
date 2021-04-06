@@ -25,7 +25,9 @@ Since everything doesn’t always go as planned, some extra time needs to be pla
 The time frame for the project spans from week 12 until approximately week 20, with a break during week 13. In total, there are 8 weeks of time 
 for the project. Since each of the analyses takes quite short time, it should be possible to perform them during the first four weeks, and thereafter analyze the data and results obtained by the analyses, and also compare the results with the results described in the article by Eckalbar et al. The genome assembly, which is the most time-consuming analysis should be performed before the 15th of April according to the course deadlines.
 
+## Data organization
 Since there will be a lot of data and different files used during the project, it is important to organize and structure everything in a good way in GitHub.The most important thing is to use informative names, so that it is clear what data that each file contains. The data should also be saved in plain text files as .tsv or .csv. Code and data should also be separated in the working directory.
 
+## Seeking help
 This project will be challenging, both since all of these analyses are new to me and also the way of working with data. If I get stuck, I will firstly 
 check the student manual, then try to contact other students who has the same article and at last contact teachers or lab assistants. A lot of information is available in the student manual, and information about all software is available on the website of Uppmax. Since I’m quite new in using both GitHub and Uppmax in the way we’re supposed to do in this course, that will probably be quite challenging in the beginning, but I will learn as I proceed with the project.
