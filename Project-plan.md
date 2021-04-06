@@ -15,7 +15,7 @@ quality assessment of the of the assembly needs to be performed, using MUMmerplo
 and functional annotation will be performed, using BRAKER. And at last, a differential expression analysis will be done using Htseq, also performed 
 under 5 minutes.
 
-![](https://user-images.githubusercontent.com/78213576/113723725-ec428800-96f1-11eb-8a98-cbded42953ce.png)
+![](https://user-images.githubusercontent.com/78213576/113728233-32014f80-96f6-11eb-892c-a7dfc254e290.png)
 
 ## Time plan and bottle-necks
 Most of the analyses that needs to be performed during this project doesn’t take so much time, except the genome assembly which possibly is the
