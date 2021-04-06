@@ -11,7 +11,7 @@ Trimmomatic which takes about 1-10 minutes per file, and thereafter another qual
 Next, a genome assembly of Illumina reads, short-reads, will be performed using SOAPdenovo. This analysis takes about 1,5 hours. Thereafter, a 
 quality assessment of the of the assembly needs to be performed, using MUMmerplot, taking up less than 5 minutes of time. After this, a structural
 and functional annotation will be performed, using BRAKER. And at last, a differential expression analysis will be done using Htseq, also performed 
-under 5 minutes.
+under 5 minutes.![](https://user-images.githubusercontent.com/78213576/113723725-ec428800-96f1-11eb-8a98-cbded42953ce.png)
 
 Most of the analyses that needs to be performed during this project doesn’t take so much time, except the genome assembly which possibly is the
 only bottle-neck. All of the analyses are preferably planned ahead in a time plan to make sure that there is enough time for the genome assembly. 
