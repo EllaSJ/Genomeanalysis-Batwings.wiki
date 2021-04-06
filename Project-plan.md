@@ -1,4 +1,4 @@
-# Aim
+## Aim
 The aim of this project is to redo the analysis described in the article “Transcriptomic and epigenomic characterization of the developing 
 bat wing” by Eckalbar et al. The article describes an analysis of how bat wings are developed by comparing gene expression and the 
 different development between fore- and hindlimbs during several embryonic stages of the bat species Miniopterus natalensis. 
@@ -6,7 +6,7 @@ By redoing the analysis using the same data and similar methods, the results obt
 Since bats are the only mammal capable of flying, the study of the development of their wings is really interesting, especially if comparing
 with a mammal closely related to the bat without wings, such as mouse. Therefore, the analysis will also contain comparisons with mouse genomes. 
 
-# Analyses and software
+## Analyses and software
 Several analyses will be performed during this project using different software. Firstly, a quality check of the bat genome data will be
 performed using the software fastQC, which takes approximately 3 minutes. The quality check will be followed by trimming of the data using 
 Trimmomatic which takes about 1-10 minutes per file, and thereafter another quality check using fastQC will be performed for another 3 minutes. 
@@ -17,7 +17,7 @@ under 5 minutes.
 
 ![](https://user-images.githubusercontent.com/78213576/113723725-ec428800-96f1-11eb-8a98-cbded42953ce.png)
 
-# Time plan and bottle-necks
+## Time plan and bottle-necks
 Most of the analyses that needs to be performed during this project doesn’t take so much time, except the genome assembly which possibly is the
 only bottle-neck. All of the analyses are preferably planned ahead in a time plan to make sure that there is enough time for the genome assembly. 
 Since everything doesn’t always go as planned, some extra time needs to be planned for too, for each analysis.
