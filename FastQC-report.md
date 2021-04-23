@@ -2,6 +2,7 @@ FastQC were run on the rna-seq files and the wgs-trimmed data files one by one d
 The following command lines were run before starting the analyses:
 
 module load bioinfo-tools
+
 module load FastQC/0.11.1
 
 Thereafter soft links for all files with raw rna-seq data and wgs-trimmed data were made one by one and put in separate folders.
