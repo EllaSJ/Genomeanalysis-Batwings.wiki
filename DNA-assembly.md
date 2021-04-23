@@ -1,0 +1,1 @@
+The DNA assembly was made using the script called "sbatch_DNA_assembly_script2.sh" and the contig file called "soap_contig_file" both in the folder DNA_assmebly_try_3 in DNA_assembly in the code folder.
