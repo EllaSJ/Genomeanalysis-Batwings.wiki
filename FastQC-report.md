@@ -34,11 +34,19 @@ After trimming the raw RNA-seq data with Trimmomatic, FastQC were run on the tri
 Where filename had the name of the current file. 
 
 ## Running MultiQC
-For all FastQC output, MultiQC were run providing a summarized report of the FastQC results, one for each of the three datasets. The MultiQC results for the three datasets can be found in code in the results folder. The following commands were run in each folder for running the MultiQC:
+For all FastQC output, MultiQC were run providing a summarized report of the FastQC results, one for each of the three datasets. The following commands were run in each folder for running the MultiQC:
 
 `module load bioinfo-tools`
 
 `module load MultiQC`
 
 `multiqc .`
+
+The MultiQC results for the three datasets can be found in the links below:
+
+[MultiQC results raw RNA-seq data](file:///Users/Ella/Documents/Civilingenjo%CC%88r_molekyla%CC%88r_bioteknik/Ar_4/Genome_Analysis/Ladda%20upp%20i%20GitHub/FastQC%20results/multiqc_report_raw_rna_data.html)
+
+[MultiQC results trimmed RNA-seq data](file:///Users/Ella/Documents/Civilingenjo%CC%88r_molekyla%CC%88r_bioteknik/Ar_4/Genome_Analysis/Ladda%20upp%20i%20GitHub/FastQC%20results/multiqc_report_trimmed_rna.html)
+
+[MultiQC results trimmed WGS-data](file:///Users/Ella/Documents/Civilingenjo%CC%88r_molekyla%CC%88r_bioteknik/Ar_4/Genome_Analysis/Ladda%20upp%20i%20GitHub/FastQC%20results/multiqc_report_trimmed_wgs_data.html)
 
