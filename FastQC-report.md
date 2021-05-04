@@ -41,16 +41,3 @@ For all FastQC output, MultiQC were run providing a summarized report of the Fas
 `module load MultiQC`
 
 `multiqc .`
-
-The MultiQC results for the three datasets can be found in the links below:
-
-[MultiQC results raw RNA-seq data](/Users/Ella/Documents/Civilingenjo%CC%88r_molekyla%CC%88r_bioteknik/Ar_4/Genome_Analysis/Ladda%20upp%20i%20GitHub/FastQC%20results/multiqc_report_raw_rna_data.html)
-
-[MultiQC results trimmed RNA-seq data](/Users/Ella/Documents/Civilingenjo%CC%88r_molekyla%CC%88r_bioteknik/Ar_4/Genome_Analysis/Ladda%20upp%20i%20GitHub/FastQC%20results/multiqc_report_trimmed_rna.html)
-
-[MultiQC results trimmed WGS-data](/Users/Ella/Documents/Civilingenjo%CC%88r_molekyla%CC%88r_bioteknik/Ar_4/Genome_Analysis/Ladda%20upp%20i%20GitHub/FastQC%20results/multiqc_report_trimmed_wgs_data.html)
-
-
-
-
-
