@@ -34,7 +34,7 @@ After trimming the raw RNA-seq data with Trimmomatic, FastQC were run on the tri
 Where filename had the name of the current file. 
 
 ## Running MultiQC
-For all FastQC output, MultiQC were run providing a summarized report of the FastQC results, one for each of the three datasets. The MultiQC results for the three datasets can be found in the results folder under code. The following commands were run in each folder for running the MultiQC:
+For all FastQC output, MultiQC were run providing a summarized report of the FastQC results, one for each of the three datasets. The MultiQC results for the three datasets can be found in code in the results folder. The following commands were run in each folder for running the MultiQC:
 
 `module load bioinfo-tools`
 
