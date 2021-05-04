@@ -1,6 +1,6 @@
 ## Trimming of raw RNA-seq data
 
-The raw RNA-seq data was pre-processed with Trimmomatic, using the script "trimmomatic_RNA_raw_data" in the folder "RNA_preprocessing_trimmomatic" in the code folder. 
+The raw RNA-seq data was pre-processed with Trimmomatic, using the script "trimmomatic_RNA_raw_data" in the folder "Trimming" in the code folder. 
 
 The following commands were used:
 
