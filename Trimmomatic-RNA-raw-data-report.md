@@ -16,4 +16,4 @@ Four output files were created:
 * Forward unpaired
 * Reverse unpaired
 
-The quality of these files were later checked using FastQC (see FastQC report). After the quality check they were used for alignment.
+The quality of these files were later checked using FastQC (see page FastQC report). After the quality check they were used for alignment (see page Alignment report).
