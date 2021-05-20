@@ -20,3 +20,29 @@ Since the annotation using the genome data I produced using SOAPdenovo (see DNA 
 For this alignment the same commands as in the first alignment were used, only replacing the genome data in the first STAR command above:
 
 `STAR --runThreadN 2 --runMode genomeGenerate --genomeDir /home/ellasj/genome_analysis/Genomeanalysis-Batwings/results/alignment_results_reference_genome --genomeFastaFiles /home/ellasj/genome_analysis/Genomeanalysis-Batwings/data/additional_dna_assemble_data/sel3_NW_015504249.fna --genomeChrBinNbits 11 --genomeSAindexNbases 13`
+
+And then running the commands for the SAM and BAM files. Since only one SAM and one BAM file were produced, I noticed that something wasn't right, since for the structural annotation using BRAKER, several BAM files were needed. Therefore, another try for the alignment was made, using the provided additional trimmed RNA-seq data instead of the trimmed data that I produced using Trimmomatic.
+
+## Alignment using STAR - Third try
+For this third try, soft links to the provided additional trimmed RNA-seq data were first made. Then STAR was run using the following commands, first producing SAM files for the differential expression:
+
+`STAR --runThreadN 2 --runMode genomeGenerate --genomeDir /home/ellasj/genome_analysis/Genomeanalysis-Batwings/results/alignment_results_reference_genome_additional_rna_data --genomeFastaFiles /home/ellasj/genome_analysis/Genomeanalysis-Batwings/data/additional_dna_assemble_data/sel3_NW_015504249.fna --genomeChrBinNbits 11 --genomeSAindexNbases 13``
+
+`for file in /home/ellasj/genome_analysis/Genomeanalysis-Batwings/data/additional_trimmed_rna_data/1P_files/*;`
+`do file_prefix_1=${file%%.trim*}`
+`file_prefix_2=${file_prefix_1#*1P_files/}`
+ `STAR  --runThreadN 2 --genomeDir /home/ellasj/genome_analysis/Genomeanalysis-Batwings/results/alignment_results_reference_genome_additional_rna_data \
+ --readFilesCommand gunzip -c --readFilesIn /home/ellasj/genome_analysis/Genomeanalysis-Batwings/data/additional_trimmed_rna_data/1P_files/$file_prefix_2.trim_1P.fastq.gz /home/ellasj/genome_analysis/Genomeanalysis-Batwings/data/additional_trimmed_rna_data/2P_files/$file_prefix_2.trim_2P.fastq.gz \
+--outFileNamePrefix /home/ellasj/genome_analysis/Genomeanalysis-Batwings/code/alignment/new_bamfiles/sam_$file_prefix_2`
+`done`
+
+Then the second command was run again to produce the BAM files for the structural annotation:
+`for file in /home/ellasj/genome_analysis/Genomeanalysis-Batwings/data/additional_trimmed_rna_data/1P_files/*;`
+`do file_prefix_1=${file%%.trim*}`
+`file_prefix_2=${file_prefix_1#*1P_files/}`
+ `STAR  --runThreadN 2 --genomeDir /home/ellasj/genome_analysis/Genomeanalysis-Batwings/results/alignment_results_reference_genome_additional_rna_data \
+ --readFilesCommand gunzip -c --readFilesIn /home/ellasj/genome_analysis/Genomeanalysis-Batwings/data/additional_trimmed_rna_data/1P_files/$file_prefix_2.trim_1P.fastq.gz /home/ellasj/genome_analysis/Genomeanalysis-Batwings/data/additional_trimmed_rna_data/2P_files/$file_prefix_2.trim_2P.fastq.gz \
+--outFileNamePrefix /home/ellasj/genome_analysis/Genomeanalysis-Batwings/code/alignment/new_bamfiles/sam_$file_prefix_2 --outSAMtype BAM SortedByCoordinate`
+`done`
+
+For these runs, one SAM and one BAM file for each read of the RNA-seq data were produced, so a total of 17 SAM and BAM files respectively. The SAM and BAM files were put in separate folders to keep track of them.
