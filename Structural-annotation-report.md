@@ -23,7 +23,8 @@ Since the genome we had produced with SOAPdenovo didn't work with BRAKER, we use
 
 `braker.pl --species=M.Natalensis --genome=/home/ellasj/genome_analysis/Genomeanalysis-Batwings/data/additional_dna_assemble_data/sel3_NW_015504249.fna --bam=/home/ellasj/genome_analysis/Genomeanalysis-Batwings/code/alignment/Aligned.sortedByCoord.out.bam --AUGUSTUS_CONFIG_PATH=/home/ellasj/genome_analysis/Genomeanalysis-Batwings/augustus_config --AUGUSTUS_BIN_PATH=/sw/bioinfo/augustus/3.4.0/snowy/bin --AUGUSTUS_SCRIPTS_PATH=/sw/bioinfo/augustus/3.4.0/snowy/scripts --GENEMARK_PATH=/sw/bioinfo/GeneMark/4.62-es/snowy`
 
-## Last tries - Using the genome from the provided additional data plus the new 17 BAM files, one for each of the reads. The same commands as before were used, just replacing the old BAM file with the 17 new ones. Also some more packages had to be added to be able to run BRAKER. See the script "annotation_braker_2" in the folder called "Structural annotation" in the code folder. The following commands were used:
+## Last tries - Using the genome from the provided additional data plus the new 17 BAM files, one for each of the reads. 
+Since one BAM file for each read were needed, the alignment using STAR had to be rerun with the provided additional trimmed RNA-seq data (see Alignment report) to get all of the 17 BAM files needed for BRAKER. The same commands as before were used, just replacing the old BAM file with the 17 new ones. Also some more packages had to be added to be able to run BRAKER. See the script "annotation_braker_2" in the folder called "Structural annotation" in the code folder. The following commands were used:
 
 `module load bioinfo-tools`
 `module load braker/2.1.1_Perl5.24.1`
