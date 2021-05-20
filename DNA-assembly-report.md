@@ -10,7 +10,7 @@ The following commands were run to do the assembly:
 
 `/sw/apps/bioinfo/SOAPdenovo/2.04-r240/rackham/bin/SOAPdenovo-63mer all -s soap_config_file -K 49 -R -o graph_prefix 1>ass.log 2>ass.er`
 
-Several outputfiles were produced, but the .scafSeq file was used to do the assembly evaluation using Quast and als the Annotation using BRAKER (see page Annotation report).
+Several outputfiles were produced, but the .scafSeq file was used to do the assembly evaluation using Quast and also the Annotation using BRAKER (see page Annotation report).
 
 ## Assembly evaluation using Quast
 The .scafSeq file was used to do the assembly evaluation using the online tool of [Quast](http://cab.cc.spbu.ru/quast/). The corresponding file produced in the paper were also run in Quast to be able to compare the quality of the new assembly. The two Quast reports can be found in the links below.
