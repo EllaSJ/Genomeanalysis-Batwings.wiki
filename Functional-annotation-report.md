@@ -10,6 +10,6 @@ The functional annotation was done using the online tool [eggNOG-Mapper](http://
 
 The fasta file containing a nucleotide sequence, also had to be converted into a protein sequence before using eggNOG-Mapper. This was done using [emboss](https://www.ebi.ac.uk/Tools/st/emboss_transeq/) and uploading the fasta file there. The standard codon table were chosen.
 
-After this, eggNOG-Mapper could be run. The results from this can be found [here](http://eggnog-mapper.embl.de/job_status?jobname=MM_l3j6g4p3). The results can also be found in a csv file in the folder "Functional annotation results" in the results folder.
+After this, eggNOG-Mapper could be run. The results from this can be found [here](http://eggnog-mapper.embl.de/job_status?jobname=MM_l3j6g4p3). The results can also be found in the file called "functional_annotation_results.tsv" in the folder "Functional annotation results" in the results folder.
 
 Several genes that were found with DESeq2 in the differential expression analysis (See Differential expression report) could also be found with eggNOG-Mapper.
