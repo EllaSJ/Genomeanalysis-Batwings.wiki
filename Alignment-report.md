@@ -9,12 +9,12 @@ The alignment was done using the script called "STAR_alignment" in the folder "A
 
 `STAR --runThreadN 2 --genomeDir /home/ellasj/genome_analysis/Genomeanalysis-Batwings/results/alignment_results_reference_genome --readFilesCommand gunzip -c --readFilesIn /home/ellasj/genome_analysis/Genomeanalysis-Batwings/code/RNA_preprocessing_trimmomatic/lane1_forward_paired.fq.gz,/home/ellasj/genome_analysis/Genomeanalysis-Batwings/code/RNA_preprocessing_trimmomatic/lane1_forward_unpaired.fq.gz,/home/ellasj/genome_analysis/Genomeanalysis-Batwings/code/RNA_preprocessing_trimmomatic/lane1_reverse_paired.fq.gz,/home/ellasj/genome_analysis/Genomeanalysis-Batwings/code/RNA_preprocessing_trimmomatic/lane1_reverse_unpaired.fq.gz`
 
-Then the following command was run to create a BAM output file to use for the annotation (see Annotation report), just adding the flag 
+Then the following command was run to create a BAM output file to use for the structural annotation (see Structural annotation report), just adding the flag 
 `-- outSAMtype BAM SortedByCoordinate` to the previous command:
 
 `STAR --runThreadN 2 --genomeDir /home/ellasj/genome_analysis/Genomeanalysis-Batwings/results/alignment_results_reference_genome --readFilesCommand gunzip -c --readFilesIn /home/ellasj/genome_analysis/Genomeanalysis-Batwings/code/RNA_preprocessing_trimmomatic/lane1_forward_paired.fq.gz,/home/ellasj/genome_analysis/Genomeanalysis-Batwings/code/RNA_preprocessing_trimmomatic/lane1_forward_unpaired.fq.gz,/home/ellasj/genome_analysis/Genomeanalysis-Batwings/code/RNA_preprocessing_trimmomatic/lane1_reverse_paired.fq.gz,/home/ellasj/genome_analysis/Genomeanalysis-Batwings/code/RNA_preprocessing_trimmomatic/lane1_reverse_unpaired.fq.gz --outSAMtype BAM SortedByCoordinate`
 
-Since the annotation using the genome data I produced using SOAPdenovo (see DNA assembly report) was of too low quality, another try using the provided additional genome data was made with the annotation. Therefore, a new alignment using the same data had to be made.
+Since the structural annotation using the genome data I produced using SOAPdenovo (see DNA assembly report) was of too low quality, another try using the provided additional genome data was made with the structural annotation. Therefore, a new alignment using the same data had to be made.
 
 ## Alignment using STAR - Second try
 For this alignment the same commands as in the first alignment were used, only replacing the genome data in the first STAR command above:
@@ -36,7 +36,7 @@ For this third try, soft links to the provided additional trimmed RNA-seq data w
 --outFileNamePrefix /home/ellasj/genome_analysis/Genomeanalysis-Batwings/code/alignment/new_bamfiles/sam_$file_prefix_2`
 `done`
 
-Then the second command was run again to produce the BAM files for the structural annotation:
+Then the second command was run again to produce the BAM files for the structural annotation (see the heading "Last tries" in "Structural annotation report"):
 `for file in /home/ellasj/genome_analysis/Genomeanalysis-Batwings/data/additional_trimmed_rna_data/1P_files/*;`
 `do file_prefix_1=${file%%.trim*}`
 `file_prefix_2=${file_prefix_1#*1P_files/}`
