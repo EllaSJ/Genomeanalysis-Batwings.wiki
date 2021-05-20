@@ -1,8 +1,10 @@
 ## DNA assembly using SOAPdenovo
 
-The DNA assembly was made using the script called "sbatch_DNA_assembly_script2.sh" and the contig file called "soap_contig_file" both in the folder DNA assembly in the code folder.
+The DNA assembly was made using the script called "sbatch_DNA_assembly_script2.sh" and the config file called "soap_config_file" both in the folder DNA assembly in the code folder.
 
-The following commands were run to do the assembly:
+The trimmed DNA files were provided and listed in the "soap_config_file", paired reads followed by unpaired reads for all of the reads. For each read several parameters were stated; maximum read length, average insert size, if the sequence needed to be reversed, in which parts the reads were used, read length cutoff value, in which order the reads were used while scaffolding, cutoff for pair number and minimum aligned length to contigs.
+
+The following commands were run in the batch script to do the assembly, using the "soap_config_file":
 
 `module load bioinfo-tools`
 
