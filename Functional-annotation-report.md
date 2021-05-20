@@ -1,7 +1,7 @@
 # Functional annotation report using eggNOG-Mapper
 The functional annotation was done using the online tool [eggNOG-Mapper](http://eggnog-mapper.embl.de/). Before the tool could be used, the extracted gff file had to be converted to a fasta file. This was done using the script called "gff_to_fasta" in the folder "Functional annotation" in the code folder. The following commands were run:
 
-`module load bioinfo-tools``
+`module load bioinfo-tools`
 
 `module load cufflinks`
 
