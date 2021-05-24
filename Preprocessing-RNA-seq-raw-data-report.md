@@ -17,3 +17,6 @@ Four output files were created:
 * Reverse unpaired
 
 The quality of these files were later checked using FastQC (see page FastQC report). After the quality check they were used for alignment (see page Alignment report).
+
+## Results and interpretations
+The results of the trimming is showed and discussed in "Quality control report", where plots from FastQC from both before and after the trimming can be found.
