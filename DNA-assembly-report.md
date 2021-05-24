@@ -1,5 +1,7 @@
 ## DNA assembly using SOAPdenovo
 
+A DNA assembly is done to try to recreate the original sequence from several contigs. A good assembly will therefore contain a low number of contigs and have a high N50 value.
+
 The DNA assembly was made using the script called "sbatch_DNA_assembly_script2.sh" and the config file called "soap_config_file" both in the folder "DNA assembly" in the code folder.
 
 The trimmed DNA files were provided and listed in the "soap_config_file", paired reads followed by unpaired reads for all of the reads. For each read several parameters were stated; maximum read length, average insert size, if the sequence needed to be reversed, in which parts the reads were used, read length cutoff value, in which order the reads were used while scaffolding, cutoff for pair number and minimum aligned length to contigs.
