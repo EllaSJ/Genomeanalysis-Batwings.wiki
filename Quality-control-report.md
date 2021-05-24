@@ -1,7 +1,7 @@
 # FastQC data quality control report
 ## Quality control on trimmed wgs-data and raw RNA-seq data
 
-FastQC were run on the rna-seq raw data files and the wgs-trimmed data files one by one directly in the terminal. 
+FastQC were run on the rna-seq raw data files and the wgs-trimmed data files one by one directly in the terminal. The reason for running FastQC was to check that the sequence data was good enough to go on with, and to be able to compare the data before and after trimming. 
 The following command lines were run before starting the analyses:
 
 `module load bioinfo-tools`
