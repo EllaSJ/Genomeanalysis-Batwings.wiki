@@ -1,3 +1,5 @@
+A structural annotation is done from assembled DNA and BAM files from an alignment to try to figure out the structure of the genome. The output files from the structural annotation can be used for functional annotation and differential expression. 
+
 ## Annotation using BRAKER
 The annotation was made using BRAKER and the script called "annotation_braker" in the folder "Annotation" in the code folder. Several modules had to be loaded to run the software, these can be seen in the script. Also a key had to be downloaded by using the following commands:
 
@@ -61,4 +63,16 @@ Since one BAM file for each read were needed, the alignment using STAR had to be
 --AUGUSTUS_CONFIG_PATH=/home/ellasj/genome_analysis/Genomeanalysis-Batwings/augustus_config --AUGUSTUS_BIN_PATH=/sw/bioinfo/augustus/3.4.0/snowy/bin --AUGUSTUS_SCRIPTS_PATH=/sw/bioinfo/augustus/3.4.0/snowy/scripts --GENEMARK_PATH=/sw/bioinfo/GeneMark/4.62-es/snowy`
 
 Since BRAKER didn't work even though all BAM files were provided, the provided additional data for the structural annotation were later used for the differential expression (see Differential expression report).
+
+## Results and interpretations
+The structural annotation was not successful in any of the tries, even though several things were tried to make it work. Firstly a new key for GeneMark was downloaded from internet, since an old or wrong key could have made it not working. But the new key made no difference, only gave another error message. 
+
+Several different versions of the different modules were tried, but didn't make any difference. Several additional modules were also added to the script.
+
+First the assembled genome from this project were used, but since that was of too low quality, the provided assembled genome were later used. This change also only gave another error message. The alignment also had to be repeated then, using the provided assembled genome to be consistent in all of the analyses.
+
+It was then noticed that the amount of BAM files provided in the script was too low since a low number of trimmed RNA-seq data files had been used in the alignment. So, the alignment had to be repeated again, this time with the provided trimmed RNA-seq data too, creating as many BAM files that was needed for the structural annotation.
+
+After all of these changes and many more small fixes, BRAKER still didn't work. The reason for this is still unknown, but because of time restrictions, the provided data from the structural annotation had to be used. 
+
 
