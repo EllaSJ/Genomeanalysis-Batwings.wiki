@@ -1,3 +1,5 @@
+An alignment is done to align RNA reads with DNA reads, to be able to know where on the DNA sequence the genes are located. The output files produced by the alignment can later be used for structural and functional annotation and differential expression analysis.
+
 ## Alignment using STAR - First try
 The alignment was done using the script called "STAR_alignment" in the folder "Alignment" in the code folder. Both the .scafSeq file produced in the DNA assembly (see page DNA assembly report) and the four trimmed RNA-seq files (see page Trimmomatic RNA raw data report) were used. The following commands were run first to create an output SAM file to use later for the differential expression (see Differential expression report):
 
@@ -46,3 +48,8 @@ Then the second command was run again to produce the BAM files for the structura
 `done`
 
 For these runs, one SAM and one BAM file for each read of the RNA-seq data were produced, so a total of 17 SAM and BAM files respectively. The SAM and BAM files were put in separate folders to keep track of them.
+
+## Results and interpretations
+For the alignment, assembled DNA data and RNA-seq data was needed. Since the quality of the DNA assembly created in this project were really low according to the assembly evaluation using Quast (see DNA assembly report), the provided assembled data were used instead in the second try. 
+
+The third try was run since too few trimmed RNA-seq files were provided which ended up in only one BAM and one SAM file which wasn't enough for the structural annotation and differential expression analysis to work. One BAM and SAM file for each data file were needed. Therefore the alignment was run a third time, now using the provided trimmed RNA-seq data. Then 17 SAM and BAM files respectively were created.
