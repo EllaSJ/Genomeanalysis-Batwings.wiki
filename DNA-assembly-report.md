@@ -1,6 +1,6 @@
-## DNA assembly using SOAPdenovo
-
 A DNA assembly is done to try to recreate the original sequence from several contigs. A good assembly will therefore contain a low number of contigs and have a high N50 value.
+
+## DNA assembly using SOAPdenovo
 
 The DNA assembly was made using the script called "sbatch_DNA_assembly_script2.sh" and the config file called "soap_config_file" both in the folder "DNA assembly" in the code folder.
 
